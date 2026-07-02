@@ -46,6 +46,12 @@ public class CoinGame{
             }
         }
 
-        System.out.print("Heads: " + game.totalHeads + ", Tails: " + game.totalTails);
+        System.out.println("Heads: " + game.totalHeads + ", Tails: " + game.totalTails);
+        
+        if (game.totalHeads > game.totalTails) {
+            System.out.println("You won");
+        } else {
+            System.out.println("You lost");
+        }
     }
 }
