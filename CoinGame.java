@@ -33,6 +33,11 @@ public class CoinGame{
         CoinGame game = new CoinGame();
         String outcome;
 
+        System.out.println("Who are you?");
+        Scanner scanner = new Scanner(System.in);
+        String playerName = scanner.nextLine();
+        System.out.println("Hello, " + playerName + "!");
+
         System.out.println("Tossing a coin...");
 
         for (int round = 1; round <= game.totalRounds; round++) {
