@@ -54,9 +54,9 @@ public class CoinGame{
         System.out.println("Heads: " + game.totalHeads + ", Tails: " + game.totalTails);
         
         if (game.totalHeads > game.totalTails) {
-            System.out.println("You won");
+            System.out.println(playerName + " won");
         } else {
-            System.out.println("You lost");
+            System.out.println(playerName + " lost");
         }
     }
 }
